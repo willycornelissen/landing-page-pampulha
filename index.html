@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filosofia para Viver | Aula de Apresentação — Nova Acrópole</title>
+  <meta name="description" content="Participe da aula de apresentação gratuita do curso Filosofia para Viver na escola de filosofia Nova Acrópole.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-wordmark" aria-label="Nova Acrópole — Início">
+        <img src="logo-nova-acropole.svg" alt="Nova Acrópole" class="brand-logo" width="141" height="82">
+      </a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#proposta">O curso</a>
+        <a href="#programa">Programa</a>
+        <a href="#inscricao">Aula aberta</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#proposta">O curso</a>
+      <a href="#programa">Programa</a>
+      <a href="#inscricao">Aula aberta</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Curso de Filosofia · Nova Acrópole</p>
+        <h1 class="hero-title">Filosofia para Viver</h1>
+        <p class="hero-subtitle">A Filosofia Prática ensina a conciliar sentimento, pensamento e ação, pensar por si mesmo e dar sentido à vida. Participe da aula de apresentação presencial e gratuita.</p>
+        <a href="#inscricao" class="btn-outline-light">Garantir vaga gratuita</a>
+      </div>
+      <div class="shape-divider shape-divider-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1000 100" preserveAspectRatio="none">
+          <path class="shape-fill" opacity="0.33" d="M473,67.3c-203.9,88.3-263.1-34-320.3,0C66,119.1,0,59.7,0,59.7V0h1000v59.7 c0,0-62.1,26.1-94.9,29.3c-32.8,3.3-62.8-12.3-75.8-22.1C806,49.6,745.3,8.7,694.9,4.7S492.4,59,473,67.3z"></path>
+          <path class="shape-fill" opacity="0.66" d="M734,67.3c-45.5,0-77.2-23.2-129.1-39.1c-28.6-8.7-150.3-10.1-254,39.1 s-91.7-34.4-149.2,0C115.7,118.3,0,39.8,0,39.8V0h1000v36.5c0,0-28.2-18.5-92.1-18.5C810.2,18.1,775.7,67.3,734,67.3z"></path>
+          <path class="shape-fill" d="M766.1,28.9c-200-57.5-266,65.5-395.1,19.5C242,1.8,242,5.4,184.8,20.6C128,35.8,132.3,44.9,89.9,52.5C28.6,63.7,0,0,0,0 h1000c0,0-9.9,40.9-83.6,48.1S829.6,47,766.1,28.9z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section section-gray" id="proposta">
+      <div class="container">
+        <div class="section-intro section-intro-centered">
+          <h2>Por que estudar Filosofia para Viver</h2>
+          <p>O programa de estudos voltado a adultos abarca os mais importantes sistemas de pensamento do Oriente e do Ocidente, com enfoque prático e aberto a todas as pessoas, independentemente de formação prévia.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-item pillar-philosophy">
+            <h3>Governar-se com sabedoria</h3>
+            <p>Desenvolve a capacidade de conciliar sentimento, pensamento e ação, pensar por si mesmo e decidir livremente com base em valores humanos essenciais.</p>
+          </article>
+          <article class="pillar-item pillar-culture is-featured">
+            <h3>Oriente e Ocidente na prática</h3>
+            <p>Aulas expositivas e práticas com exercícios para desenvolver consciência, atenção, concentração, memória, hábitos, imaginação e vontade.</p>
+          </article>
+          <article class="pillar-item pillar-volunteering">
+            <h3>Vivência e aprofundamento</h3>
+            <p>Mesmo programa realizado nas sedes da Nova Acrópole em todo o mundo, com oportunidades de oficinas, trabalhos voluntários e cursos de aprofundamento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="programa">
+      <div class="container">
+        <div class="section-intro section-intro-centered">
+          <h2>Conheça alguns temas do programa</h2>
+          <p>O curso aprofunda o autoconhecimento, qualifica as relações humanas e promove a reflexão sobre o sentido da existência.</p>
+        </div>
+
+        <div class="syllabus-layout">
+          <div class="segmented-tabs" role="tablist" aria-label="Temas do curso">
+            <button class="tab-item is-active" role="tab" aria-selected="true" aria-controls="panel-etica" id="tab-etica" data-tab="etica" type="button">
+              Ética e valores humanos
+            </button>
+            <button class="tab-item" role="tab" aria-selected="false" aria-controls="panel-sociabilidade" id="tab-sociabilidade" data-tab="sociabilidade" type="button">
+              Relações humanas
+            </button>
+            <button class="tab-item" role="tab" aria-selected="false" aria-controls="panel-historia" id="tab-historia" data-tab="historia" type="button">
+              Construir o futuro
+            </button>
+            <button class="tab-item" role="tab" aria-selected="false" aria-controls="panel-pratica" id="tab-pratica" data-tab="pratica" type="button">
+              Exercícios práticos
+            </button>
+          </div>
+
+          <div class="tab-stage">
+            <div class="tab-panel is-active" role="tabpanel" id="panel-etica" aria-labelledby="tab-etica">
+              <h3>Potencializar a ética e os valores humanos</h3>
+              <p>O autoconhecimento é o primeiro passo rumo à própria transformação e à gestão afetiva mais sábia na convivência com os demais e com o entorno.</p>
+              <ul class="topic-list">
+                <li>Filosofia Natural: filosofia ativa como modo de vida e valores humanos</li>
+                <li>O Ser Humano e o Cosmos: constituição humana e teoria do Dharma e Karma na Índia</li>
+                <li>Sabedoria da Índia e do Tibete: simbolismo do Bhagavad Gîta e A Voz do Silêncio</li>
+                <li>Filosofia Budista e China: superação das crises e a ética coletiva em Confúcio</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-sociabilidade" aria-labelledby="tab-sociabilidade" hidden>
+              <h3>Para melhorar as relações humanas</h3>
+              <p>A sociedade e os relacionamentos harmônicos resultam de indivíduos conscientes e ativos, superando a ignorância, o preconceito e o medo.</p>
+              <ul class="topic-list">
+                <li>O Desafio de Viver na Sociedade: convivência, educação e protagonismo cidadão</li>
+                <li>Grécia Clássica e Neoplatonismo: Platão (mito da caverna), Aristóteles (felicidade) e Plotino</li>
+                <li>Egito Antigo: a regra de Maat e a justiça como impulso coletivo</li>
+                <li>Roma e os Estoicos: cidadãos do mundo com Sêneca, Epíteto e Marco Aurélio</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-historia" aria-labelledby="tab-historia" hidden>
+              <h3>Para construir o futuro</h3>
+              <p>Encontrar o sentido da vida começa com o exercício da força de vontade, do amor e do serviço ao próximo, praticando virtudes humanas no cotidiano.</p>
+              <ul class="topic-list">
+                <li>Filosofia da História: a experiência como motor do futuro e suas fontes</li>
+                <li>História e Mitologia: realidade psicológica dos mitos e propriedade dos símbolos</li>
+                <li>Os Ciclos da História: o movimento da humanidade e a roda da história</li>
+                <li>Liberdade e Destino: a teoria histórica de Cícero, arquétipos e evolução humana</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-pratica" aria-labelledby="tab-pratica" hidden>
+              <h3>Exercícios práticos</h3>
+              <p>O curso se desenvolve por meio de aulas expositivas e práticas, com exercícios propostos para refletir e aplicar na vivência diária.</p>
+              <ul class="topic-list">
+                <li>Desenvolvimento da consciência, da atenção e da concentração</li>
+                <li>Treinamento da memória, inteligência e imaginação</li>
+                <li>Formação de hábitos conscientes e fortalecimento da vontade</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-teal" id="inscricao">
+      <div class="shape-divider shape-divider-top shape-divider-white" aria-hidden="true">
+        <svg viewBox="0 0 2600 131.1" preserveAspectRatio="none">
+          <path class="shape-fill" d="M0 0L2600 0 2600 69.1 0 0z"></path>
+          <path class="shape-fill" style="opacity:0.5" d="M0 0L2600 0 2600 69.1 0 69.1z"></path>
+          <path class="shape-fill" style="opacity:0.25" d="M2600 0L0 0 0 130.1 2600 69.1z"></path>
+        </svg>
+      </div>
+      <div class="container registration-grid">
+        <div class="registration-info">
+          <p class="banner-kicker">Filosofia para Viver</p>
+          <h2>Participe da aula de apresentação</h2>
+          <p>Encontro presencial aberto a todas as pessoas, independentemente de formação prévia. Reserve seu lugar gratuitamente.</p>
+
+          <dl class="event-details">
+            <div class="detail-row">
+              <dt>Quando</dt>
+              <dd>27 de janeiro de 2027, às 19h30</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Formato</dt>
+              <dd>Presencial</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Local</dt>
+              <dd>
+                <strong>Nova Acrópole Pampulha</strong><br>
+                Rua Castelo da Beira, 299, bairro Castelo, Belo Horizonte<br>
+                JL Mall, Sala 23
+              </dd>
+            </div>
+            <div class="detail-row">
+              <dt>Investimento</dt>
+              <dd>Entrada gratuita mediante inscrição</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="registration-form-wrap">
+          <form class="registration-form" id="registration-form" novalidate>
+            <div class="field-group">
+              <label for="nome">Nome completo</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required autocomplete="name">
+            </div>
+
+            <div class="field-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required autocomplete="email">
+            </div>
+
+            <div class="field-group">
+              <label for="whatsapp">WhatsApp</label>
+              <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 99999-9999" required autocomplete="tel">
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn-outline-light btn-full">Confirmar inscrição gratuita</button>
+          </form>
+
+          <div class="registration-success" id="registration-success" hidden>
+            <h3>Vaga confirmada</h3>
+            <p id="success-message"></p>
+            <button type="button" class="text-action" id="reset-form">Fazer outra inscrição</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-primary">
+      <div class="container footer-inner">
+        <div class="footer-brand-block">
+          <img src="logo-nova-acropole.svg" alt="Nova Acrópole" class="footer-logo" width="141" height="82">
+        </div>
+        <p class="footer-note">Escola Internacional de Filosofia, Cultura e Voluntariado</p>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <div class="container">
+        <p>© 2026 Nova Acrópole | Organização Internacional de Filosofia, Cultura e Voluntariado.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
